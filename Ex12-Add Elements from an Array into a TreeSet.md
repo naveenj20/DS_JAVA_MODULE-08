@@ -1,43 +1,38 @@
-# Ex12 Add Elements from an Array into a TreeSet
-## DATE:30-10-2026
+# Ex13 Fill the First 10 Elements of an Array with a Constant using Arrays.fill()
+## DATE: 31-10-2026
 ## AIM:
-To write a Java program that adds elements from an array into a TreeSet and displays the elements in sorted order.
+To write a Java program that fills the first 10 elements of an array with a constant value using the Arrays.fill() method.
 ## Algorithm
 1. Start the program.
-2. Initialize an array with integer elements.
-3. Create an empty TreeSet.
-4. Add all elements from the array into the TreeSet.
-5. Display the elements of the TreeSet (which are automatically sorted).
-6. Stop the program.
-   
+2. Create an integer array of size 10.
+3. Use Arrays.fill() to assign a constant value to all 10 elements.
+4. Print the array elements using Arrays.toString().
+5. End the program.
+ 
 
 ## Program:
 ```
 /*
-Program that adds elements from an array into a TreeSet and displays the elements in sorted order.
+Program to FILL the first 10 elements of an array with a constant value using the Arrays.fill() method.
 Developed by: Naveen Jaisanker
 RegisterNumber: 212224110039
 */
-import java.util.*;
+import java.util.Arrays;
 
-public class ArrayToTreeSet {
+public class FillArray {
     public static void main(String[] args) {
-        Integer[] arr = {50, 20, 40, 10, 30};
-
-        TreeSet<Integer> set = new TreeSet<>(Arrays.asList(arr));
-
-        System.out.println("Array elements: " + Arrays.toString(arr));
-        System.out.println("TreeSet elements (sorted): " + set);
+        int[] arr = new int[10];
+        Arrays.fill(arr, 5);
+        System.out.println("Array after filling: " + Arrays.toString(arr));
     }
 }
- 
 */
 ```
 
 ## Output:
 
-<img width="446" height="65" alt="image" src="https://github.com/user-attachments/assets/42b2a190-23fa-4210-87b2-89a7e7458b27" />
+<img width="477" height="54" alt="image" src="https://github.com/user-attachments/assets/df1870c0-8949-4e78-9c6f-28cc4f6310d8" />
 
 
 ## Result:
-The program successfully adds elements from an array into a TreeSet.
+The program successfully fills the first 10 elements of the array with the constant value 5 using the Arrays.fill() method.
